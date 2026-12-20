@@ -118,7 +118,8 @@ if display is not None:
 - [LuxTTS-Comfyui](https://github.com/DragonDiffusionbyBoyo/BoyoLuxTTS-Comfyui.git): Nodes to use LuxTTS in comfyui.
 - [FalAI hosting](https://fal.ai/models/fal-ai/lux-tts): Luxtts demo hosted by FalAI
 - [Lux-TTS ONNX](https://github.com/ningyos/luxtts-onnx): Onnx code to use luxtts
-
+- [![On StackMap](https://img.shields.io/endpoint?url=https%3A%2F%2Fstackmap.shipwithai.xyz%2Fapi%2Fbadge%2Fluxtts.json)](https://stackmap.shipwithai.xyz/repos/ysharma3501/luxtts?utm_source=badge)
+  
 Thanks to all community contributions!
 
 ## Info
